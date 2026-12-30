@@ -1,3 +1,11 @@
+> **已合并至新版，停止维护。**
+>
+> 本仓库的技能包、原说明及 MIT 许可已迁入 [skills-contest-research](https://github.com/libra-sys/skills-contest-research) 的 [技能目录](https://github.com/libra-sys/skills-contest-research/tree/main/skills/vocational-skills-competition-research)。完整资料、数据与脚本请使用新版；后续更新和问题反馈统一在新版处理。
+>
+> 本仓库仅作为只读历史归档保留。以下为历史说明，其中政策、年份和比例信息使用前须重新核实。
+
+---
+
 # 职业院校技能大赛调研
 
 > WorkBuddy Skill · 作者 libra-eyes · MIT 协议
